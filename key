@@ -1,0 +1,11 @@
+key Challenges and Solutions 
+
+ Challenge 1: Complexity
+    White box testing can be complex and time-consuming, especially for large systems.
+     Solution: Use automated tools to analyze the code and identify areas that need testing.
+Challenge 2: Code Access
+     White box testing requires access to the source code.
+     Solution: Work closely with developers to gain access to the code and ensure testers have the necessary skills and knowledge.
+Challenge 3: Test Maintenance
+    White box tests can be brittle and require frequent updates as the code changes.
+    Solution: Use testing frameworks and tools that support refactoring and automated testing.
