@@ -1,0 +1,19 @@
+White Box Testing Examples
+
+1. Example 1: Login Function
+A login function checks if the username and password match. A white box tester would examine the code to ensure it checks for:
+     Empty username or password
+    Invalid username or password
+    Valid username and password
+
+2. Example 2: Calculator Program
+A calculator program has a function to calculate the sum of two numbers. A white box tester would examine the code to ensure it handles:
+     Positive numbers
+    Negative numbers
+     Zero
+     Non-numeric inputs
+
+3. Example 3: Loop Iteration
+A program has a loop that iterates 10 times. A white box tester would examine the code to ensure it:
+     Iterates the correct number of times
+     Handles loop termination correctly
